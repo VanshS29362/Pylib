@@ -1,0 +1,29 @@
+# Build artifacts (generated -- keep them out of git)
+dist/
+build/
+*.egg-info/
+src/*.egg-info/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials -- never commit these
+.pypirc
+*.token
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Example plot output
+examples/*.png
