@@ -13,6 +13,19 @@ back plain summaries, betting metrics, and clean seaborn charts.
 pip install sportsbet-eda-vanshs29362
 ```
 
+## Running it on the Terminal
+python -c "
+import sportsbet_eda as sb
+print(sb.__version__)
+df = sb.sample_bets()
+print(df.shape)
+print(sb.summarize(df))
+print(sb.bet_summary(df))
+sb.set_theme()
+sb.plot_cumulative_profit(df)
+print('OK')
+"
+
 ## Quickstart
 
 ```python
